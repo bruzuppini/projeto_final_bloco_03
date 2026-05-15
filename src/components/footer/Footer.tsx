@@ -1,36 +1,38 @@
-import { FacebookLogoIcon, InstagramLogoIcon, LinkedinLogoIcon } from "@phosphor-icons/react"
+import { FacebookLogoIcon, InstagramLogoIcon, LinkedinLogoIcon } from "@phosphor-icons/react";
 
 function Footer() {
 
-  let data = new Date().getFullYear()
+  let data = new Date().getFullYear();
 
   return (
-    <>
-      <div className="flex justify-center bg-blue-600 text-white">
-        <div className="container flex flex-col items-center py-4">
-          
-          <p className='text-xl font-bold'>
-            Farmácia | Copyright: {data}
-          </p>
+    <div className="bg-gradient-to-r from-blue-700 to-blue-500 text-white mt-10">
+      <div className="container mx-auto flex flex-col items-center py-6 gap-3">
+        
+        <p className="text-xl font-bold tracking-wide">
+          Farmácia | Copyright: {data}
+        </p>
 
-          <p className='text-lg'>Acompanhe nossas redes sociais</p>
+        <p className="text-sm text-blue-100 opacity-90">
+          Acompanhe nossas redes sociais
+        </p>
 
-          <div className='flex gap-2'>
-            <a href="https://www.linkedin.com/in/brunazuppini/" target="_blank">
-                <LinkedinLogoIcon size={48} weight='bold' />
-            </a>
-            <a href="https://www.instagram.com/bruzuppini/" target="_blank">
-                <InstagramLogoIcon size={48} weight='bold' />
-            </a>
-            <a href="https://www.facebook.com/brunazuppini" target="_blank">
-                <FacebookLogoIcon size={48} weight='bold' />
-            </a>
-          </div>
+        <div className="flex gap-6 mt-2">
+          <a href="https://www.linkedin.com/in/brunazuppini/" target="_blank" className="hover:scale-110 transition">
+            <LinkedinLogoIcon size={34} weight="bold" />
+          </a>
 
+          <a href="https://www.instagram.com/bruzuppini/" target="_blank" className="hover:scale-110 transition">
+            <InstagramLogoIcon size={34} weight="bold" />
+          </a>
+
+          <a href="https://www.facebook.com/brunazuppini" target="_blank" className="hover:scale-110 transition">
+            <FacebookLogoIcon size={34} weight="bold" />
+          </a>
         </div>
+
       </div>
-    </>
+    </div>
   )
 }
 
-export default Footer
+export default Footer;

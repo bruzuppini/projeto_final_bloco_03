@@ -1,24 +1,34 @@
-import { Link } from 'react-router-dom'
+import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
-    <>
-      <div className='w-full flex justify-center py-4 bg-blue-600 text-white'>
+    <div className='w-full bg-gradient-to-r from-blue-700 to-blue-500 shadow-md'>
 
-        <div className="container flex justify-between text-lg mx-8">
-          <Link to='/home' className="text-2xl font-bold">Farmácia</Link> 
+      <div className="container mx-auto flex justify-between items-center py-4 px-6 text-white">
 
-          <div className='flex gap-4'>
+        <Link to='/' className="text-2xl font-bold tracking-wide hover:scale-105 transition">
+          Farmácia
+        </Link>
+
+        <div className='flex items-center gap-6'>
+
+          <Link to='/' className="hover:text-gray-200 transition">
             Home
+          </Link>
+
+          <Link to='/categorias' className="hover:text-gray-200 transition">
             Categorias
+          </Link>
+
+          <Link to='/categorias/nova' className="bg-white text-blue-600 px-4 py-2 rounded-full font-semibold hover:bg-blue-100 transition">
             Cadastrar Categoria
-            Produtos
-          </div>
+          </Link>
         </div>
 
       </div>
-    </>
-  )
+
+    </div>
+  );
 }
 
-export default Navbar
+export default Navbar;
